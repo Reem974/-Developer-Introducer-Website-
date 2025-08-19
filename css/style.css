@@ -1,0 +1,83 @@
+header{
+    background-image: url(../imges/img-2.jpg);
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+}
+.icon{
+width:30px;
+height: 30px;
+/* border: 1px white solid;
+border-radius: 50%; */
+}
+.logo{
+   color: purple;
+}
+.btn{
+    border-radius: 20px;
+    border: plum 1px solid;
+    color: azure;
+
+}
+.btn:hover{
+    background-color: rgb(174, 124, 220);
+}
+.title h2{
+    font-family: 'FontAwesome';
+    font-size: 5rem;
+    font-weight: 900;
+    color: #ececec;
+    letter-spacing: 5px;
+   
+}
+.title h3{
+   font-family: 'FontAwesome';
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: #2c2a2a;
+     letter-spacing: 5px;
+}
+.header-content{
+  animation-duration: 3s;
+  animation-name: slide-in;
+}
+
+@keyframes slide-in {
+  from {
+    translate: 150vw 0;
+    scale: 200% 1;
+  }
+
+  to {
+    translate: 0 0;
+    scale: 100% 1;
+  }
+}
+.client-feedback{
+  border: solid 4px #f1f1f1;
+}
+.client-img{
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  transform: translateY(50%);
+  border: #ececec solid 4px;
+}
+.client-feedback h6{
+  position: relative;
+}
+.client-feedback h6::after{
+  content:"";
+  background-color: blueviolet;
+  width:10%;
+height: 2px;
+position: absolute;
+top:100%;
+left:45%;
+}
+.carousel-indicators [data-bs-target]{  
+  width:20px;
+  height: 20px;
+  border-radius: 50%;
+  text-indent: 0!important;
+}
